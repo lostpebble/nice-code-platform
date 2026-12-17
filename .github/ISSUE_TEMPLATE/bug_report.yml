@@ -1,0 +1,69 @@
+name: Bug report
+description: Something in a @nice-code package does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Found a security problem? Please don't report it here. Send [a private report](https://github.com/lostpebble/nice-code-platform/security/advisories/new) instead.
+
+        The fix may already be out: check the [changelog](https://nicecode.io/production/changelog/) first.
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      description: Pick every one that is involved.
+      multiple: true
+      options:
+        - "@nice-code/action"
+        - "@nice-code/commander"
+        - "@nice-code/common-errors"
+        - "@nice-code/devtools"
+        - "@nice-code/devtools-cli"
+        - "@nice-code/devtools-core"
+        - "@nice-code/devtools-relay"
+        - "@nice-code/devtools-vite"
+        - "@nice-code/error"
+        - "@nice-code/process"
+        - "@nice-code/realm"
+        - "@nice-code/state"
+        - "@nice-code/util"
+        - "@nice-code/wire"
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: All packages share one version. If yours are mixed, list them.
+      placeholder: 0.120.1
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can we make it happen?
+      description: The smallest snippet, repository or list of steps that shows it.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: The runtime and its version, your OS (say if it's WSL), and your TypeScript and bundler versions.
+      placeholder: Node 24.1, Windows 11 with WSL, TypeScript 5.9, Vite 8
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output
+      description: Stack traces or logs. Take out tokens, keys and personal data first.
+      render: text

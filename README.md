@@ -49,7 +49,9 @@ Every package releases **in lockstep at one version**, so upgrade them together 
 [Stability & Versioning](https://nicecode.io/production/stability/).
 
 Not sure which packages you need? Start at
-[**What are you building?**](https://nicecode.io/getting-started/choosing/)
+[**What are you building?**](https://nicecode.io/getting-started/choosing/) The versions of Node,
+Bun, TypeScript, React and Cloudflare Workers they support are in
+[What It Runs On](https://nicecode.io/production/runtimes/).
 
 ### Core libraries
 
@@ -90,7 +92,7 @@ Full documentation for every package is at **https://nicecode.io**.
 
 Good bug reports get fixed faster. Please include:
 
-1. **Which package** and the **version** you're on (e.g. `@nice-code/action@0.107.0`). All
+1. **Which package** and the **version** you're on (e.g. `@nice-code/action@0.120.1`). All
    packages share one version — if yours are mixed, say so.
 2. **What you expected** to happen vs. **what actually happened**.
 3. A **minimal reproduction** — the smallest snippet, repo, or steps that trigger it.
@@ -109,9 +111,12 @@ not just the proposed solution — it helps us find the best fit across the libr
 
 ## Security
 
-**Please do not report security vulnerabilities in public issues.** Instead, disclose them
-privately by emailing the maintainer or using GitHub's
-[private vulnerability reporting](../../security/advisories/new).
+**Please do not report security vulnerabilities in public issues.** Send
+[a private report](../../security/advisories/new) instead. Only the maintainers can read it.
+
+[SECURITY.md](SECURITY.md) has the short version, and
+[Reporting a Vulnerability](https://nicecode.io/production/security-policy/) says which versions get
+fixes and what each package protects.
 
 ---
 
@@ -123,6 +128,12 @@ private for now. This repo is how we stay in touch with users.
 
 **Can I still use the packages?**
 Absolutely — they're published on npm and free to install and use as before.
+
+**What is the license?**
+[PolyForm Perimeter 1.0.0](https://polyformproject.org/licenses/perimeter/). You can
+use, change and ship the packages in anything you make, commercial work included. What it does not
+allow is offering a product that competes with the packages themselves, such as a copy of them sold
+or given away as your own. Every package includes the full `LICENSE`.
 
 **Will the source be reopened?**
 Possibly in the future. There are no guarantees at this stage.

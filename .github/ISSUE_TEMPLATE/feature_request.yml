@@ -1,0 +1,16 @@
+name: Feature request
+description: Something you would like the packages to do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The use case, and what stands in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: An API you would like to write, or how another library does it. Leave it empty if you don't know.
